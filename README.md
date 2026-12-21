@@ -8,9 +8,33 @@
 - **Healthcare tech:** building small tools and algorithms to explore how better product decisions can improve care
 - **AI-assisted product work:** Claude skills that make PM workflows faster and more rigorous
 
-## What you'll find here
+## Projects
 
-Each project includes a **"Why this exists"** section covering the problem, my approach, and the trade-offs I made. I care as much about the decisions as the output.
+### [Supplement Stack](https://github.com/melaniebinder/Supplement-Stack-Checker) · [Try the demo](https://melaniebinder.github.io/Supplement-Stack-Checker/)
+
+Find out which supplements you actually need, what food or habits could replace, and how to take the rest safely alongside medication. I built it after my pharmacist warned me about an interaction no label had mentioned. Every flag opens to the source quote behind it, and there is nothing to sell.
+
+*Case study with the PRD, decision log, and evidence model, plus a web demo on a sample of the data. An iOS app is in development. It's a prototype, not medical advice.*
+
+### [Cycle Chart](https://github.com/melaniebinder/Cycle-Tracking-App) · [Open the app](https://melaniebinder.github.io/Cycle-Tracking-App/)
+
+A web app that puts temperature, LH tests, symptoms, and notes on one chart per cycle, ready to print for a health professional. It imports overnight skin temperature from Garmin, compares cycles side by side, and keeps your entries in your browser.
+
+### [Claude PM Skills](https://github.com/melaniebinder/Claude-PM-Skills)
+
+Five Claude skills for the parts of product work that are easy to rush:
+
+| Skill | What it does |
+|---|---|
+| [ai-feature-spec](https://github.com/melaniebinder/Claude-PM-Skills/tree/main/skills/ai-feature-spec) | Turns an AI feature idea into a spec with an eval plan, failure modes, guardrails, and cost |
+| [experiment-design](https://github.com/melaniebinder/Claude-PM-Skills/tree/main/skills/experiment-design) | Builds an A/B test plan with decision rules set before launch |
+| [prd-stress-test](https://github.com/melaniebinder/Claude-PM-Skills/tree/main/skills/prd-stress-test) | Reviews a PRD the way a skeptical leadership team would |
+| [exec-narrative](https://github.com/melaniebinder/Claude-PM-Skills/tree/main/skills/exec-narrative) | Turns messy notes into a decision-ready memo |
+| [design-taste-sparring](https://github.com/melaniebinder/Claude-PM-Skills/tree/main/skills/design-taste-sparring) | Challenges your design calls and scores your reasoning |
+
+### [Bonne Question Research](https://github.com/melaniebinder/Bonne-Question-Research)
+
+The evidence briefs behind my Substack articles, with study links, key numbers, and caveats. So far: stress and fertility, New Year's resolutions, running watches, and sleep vs. early workouts.
 
 ## How I think about product
 
@@ -20,7 +44,7 @@ Each project includes a **"Why this exists"** section covering the problem, my a
 
 ## Let's connect
 
-- LinkedIn: [www.linkedin.com/in/melaniecoissard]
+- LinkedIn: [linkedin.com/in/melaniecoissard](https://www.linkedin.com/in/melaniecoissard)
 - Writing: *Back to Baseline* on Substack
 
 *Everything here is built on my own time with public or synthetic data. Views are my own.*
