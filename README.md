@@ -5,8 +5,9 @@
 ## What I work on
 
 - **B2B growth:** activation, expansion, and the frameworks behind them
-- **Healthcare tech:** building small tools and algorithms to explore how better product decisions can improve care
-- **AI-assisted product work:** Claude skills that make PM workflows faster and more rigorous
+- **Consumer health:** tools that help people understand their own health data and make better-informed decisions, like Supplement Stack and Cycle Chart
+- **AI-assisted product work:** Claude skills that make PM workflows faster and more rigorous, and working prototypes built with Claude Code
+- **Evidence-based writing:** everyday health questions, answered by reading the studies
 
 ## Projects
 
